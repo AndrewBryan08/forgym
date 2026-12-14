@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  body {
+    @apply bg-latar text-navy antialiased;
+  }
+}
+
+@layer components {
+  .kartu {
+    @apply bg-white rounded-xl border border-slate-200 shadow-sm;
+  }
+  .tombol-utama {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-emerald px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-emerald-dark focus:outline-none focus:ring-2 focus:ring-emerald focus:ring-offset-2 disabled:opacity-60 disabled:cursor-not-allowed;
+  }
+  .kolom-form {
+    @apply w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-navy placeholder-slate-400 transition-colors focus:border-emerald focus:outline-none focus:ring-2 focus:ring-emerald/20;
+  }
+  .label-form {
+    @apply block text-sm font-medium text-navy mb-1.5;
+  }
+  .badge {
+    @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-xs font-semibold;
+  }
+}
